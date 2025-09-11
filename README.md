@@ -21,5 +21,5 @@ The user has to guess a number between 0 and 9, and the app responds with styled
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/higher-lower-flask.git
+   git clone https://github.com/Shahid-Ali-Dev/Higher-Lower-Flask.git
    cd higher-lower-flask
